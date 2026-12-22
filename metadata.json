@@ -1,0 +1,6 @@
+{
+  "name": "威海印象 · 三分钟无声大屏宣传片",
+  "description": "面向接待展示与大屏循环播放的威海写实风景宣传片，含 1080P 纯无声 3 分钟 MP4 成片、18 镜头分镜脚本、实景素材库与自定义无声导出剪辑台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif-cn: "Noto Serif SC", "Cormorant Garamond", Georgia, serif;
+  --font-serif-en: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-sans-cn: "Noto Sans SC", "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono-tc: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --surface-canvas: #080b0f;
+  --surface-elevated: #0f141b;
+  --surface-hover: #151c26;
+  --border-hairline: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.24);
+  --accent-sea: #3b82f6;
+  --accent-sea-hover: #2563eb;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans-cn);
+  background-color: var(--surface-canvas);
+  color: #f1f5f9;
+}
+
+.font-display-serif {
+  font-family: var(--font-serif-cn);
+}
+
+.font-en-serif {
+  font-family: var(--font-serif-en);
+}
+
+.font-timecode {
+  font-family: var(--font-mono-tc);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom range input for cinema timeline scrubber */
+input[type="range"].cinema-scrubber {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].cinema-scrubber::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+input[type="range"].cinema-scrubber::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -4.5px;
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].cinema-scrubber:hover::-webkit-slider-thumb {
+  transform: scale(1.25);
+}
+
+input[type="range"].cinema-scrubber::-moz-range-track {
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+input[type="range"].cinema-scrubber::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: none;
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
